@@ -1,4 +1,4 @@
-# 🪣 RustBucket
+#  RustBucket
 
 ![Rust](https://img.shields.io/badge/language-Rust-orange?style=flat-square&logo=rust)
 ![Platform](https://img.shields.io/badge/platform-Windows-blue?style=flat-square&logo=windows)
@@ -9,7 +9,7 @@ RustBucket is a custom shell written in Rust with basic functionality and compat
 
 ---
 
-## 📋 Prerequisites
+## Prerequisites
 
 - **Rust & Cargo** — install from [rustup.rs](https://rustup.rs) if not already installed
 - **Windows 10 or later** — required for ANSI colour/escape sequence support in the terminal
