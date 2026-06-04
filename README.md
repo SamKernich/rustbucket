@@ -103,7 +103,6 @@ echo $?              # exit code of last command
 | [`sysinfo`](https://crates.io/crates/sysinfo) | CPU, memory, disk, network and temperature statistics |
 | [`tabled`](https://crates.io/crates/tabled) | Formatted table output for `ls` |
 | [`which`](https://crates.io/crates/which) | Locate executables on `$PATH` |
-| [`winapi`](https://crates.io/crates/winapi) | Windows API bindings |
 
 ---
 
