@@ -1,0 +1,9 @@
+[package]
+name = "rustbucket"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sysinfo = "0.39.3"
+tabled = "0.21.0"
+which = "8.0.2"
